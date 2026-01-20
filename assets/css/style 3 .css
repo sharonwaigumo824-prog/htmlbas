@@ -1,0 +1,63 @@
+body{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    margin: o;
+    background-color: pink;
+    background-image: url();
+
+}
+.header{
+    background-color: black;
+    color: aqu;
+    text-align: center;
+    padding: 20px;
+}
+.nav{
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+.nav a{
+    color: rgb(240, 245, 255);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+.nav a:hover{
+    text-decoration: underline;
+
+}
+.service{
+    background-color: rgb(17, 0, 255);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 5px;
+}
+.welcome{
+    background-color: black(245, 236, 220);
+    padding: 15px;
+    margin: 15px;
+    border-radius: 5px;
+}
+.card{
+    background-color: blue;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 5px;
+}
+.btn{
+    background-color: aliceblue;
+    color: beige;
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.footer{
+    background-color: azure;
+    color: black;
+    text-align: center;
+    padding: 10px;
+
+}
